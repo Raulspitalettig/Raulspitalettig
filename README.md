@@ -2,15 +2,136 @@
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Raul Spitaletti"/>
 </div>
+
+---
+
+## Featured Projects
+
+### Desh+Dados | Data Management Platform
+
+Plataforma web desenvolvida para gerenciamento, organização e visualização de dados em um ambiente centralizado.
+
+O projeto integra diferentes camadas de software, permitindo aplicar conceitos de desenvolvimento Full Stack, arquitetura de sistemas e manipulação de dados.
+
+**Principais competências aplicadas:**
+
+- Gerenciamento e visualização de dados.
+- Desenvolvimento Full Stack.
+- Criação e consumo de APIs.
+- Integração entre Front-end e Back-end.
+- Regras de negócio e arquitetura de software.
+
+---
+
+### Studia | Study Management System
+
+Sistema web desenvolvido para gerenciamento de cursos e estudos, integrando interface, Back-end e banco de dados relacional.
+
+**Principais funcionalidades:**
+
+- Cadastro e gerenciamento de usuários.
+- Sistema de login e autenticação.
+- Operações CRUD.
+- Validação de dados.
+- Comunicação via API REST.
+- Persistência em PostgreSQL.
+
+**Stack:** Python · Flask · PostgreSQL · SQL · HTML · CSS · REST API · JSON
+
+---
+
+### Sales Analytics | Data Analysis Project
+
+Projeto de análise comercial desenvolvido para aplicar conceitos de análise, engenharia e modelagem de dados em um cenário empresarial simulado.
+
+**Escopo do projeto:**
+
+- Geração de 500 clientes e 10 lojas.
+- Geração de 5.000 registros de vendas.
+- Geração de dados sintéticos com Faker.
+- Modelagem de banco de dados relacional.
+- Relacionamentos entre tabelas.
+- Extração, tratamento e transformação de dados.
+- Análise de faturamento e desempenho comercial.
+- Desenvolvimento de indicadores e relatórios.
+
+**Stack:** Python · Pandas · PostgreSQL · SQL · Faker
+
+**Status:** Em desenvolvimento.
+
+---
+
+### Credit Analytics | Financial Data Analysis
+
+Projeto voltado à análise de crédito, aplicação de regras de negócio e avaliação de indicadores financeiros.
+
+**Principais competências aplicadas:**
+
+- Análise de perfis de clientes.
+- Regras de aprovação de crédito.
+- Modelagem de clientes, empréstimos e faturas.
+- Integração entre Python e PostgreSQL.
+- Consultas SQL e relacionamentos.
+- Simulação de indicadores financeiros.
+- Análise de ROI e Payback.
+
+**Stack:** Python · PostgreSQL · SQL · SQLAlchemy
+
+**Status:** Em desenvolvimento.
+
+---
+
+### Helpdesk | Ticket Management System
+
+Sistema de gerenciamento de chamados de suporte, desenvolvido com foco em arquitetura Back-end e APIs REST.
+
+**Principais competências aplicadas:**
+
+- Modelagem de banco de dados.
+- Estruturação de APIs REST.
+- Integração entre aplicação e banco de dados.
+- Organização de rotas e endpoints.
+- Arquitetura de software em camadas.
+
+**Stack:** Python · FastAPI · PostgreSQL · SQL · JSON
+
+**Status:** Em desenvolvimento.
+
+---
+
+### Inventory Management | REST API
+
+API REST desenvolvida para gerenciamento de produtos e controle de estoque.
+
+**Principais funcionalidades:**
+
+- Cadastro, consulta, atualização e exclusão de produtos.
+- Operações CRUD.
+- Métodos HTTP: GET, POST, PUT e DELETE.
+- Integração com banco de dados relacional.
+- Processamento de dados em JSON.
+
+**Stack:** Python · Flask · PostgreSQL · SQL · REST API
+
+---
+
+### Professional Portfolio
+
+Portfólio profissional reunindo projetos, competências técnicas, experiências e soluções desenvolvidas na área de tecnologia.
+
+[![Portfolio](https://img.shields.io/badge/Access_Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/portifolio)
+
+---
+
 ## About Me
 
 Estudante de Análise e Desenvolvimento de Sistemas, direcionando minha carreira para Análise de Dados, Engenharia de Dados e Business Intelligence.
 
-Desenvolvo projetos práticos envolvendo extração, tratamento, transformação, modelagem e análise de dados, utilizando Python, SQL, bancos de dados relacionais e ferramentas de Business Intelligence.
+Desenvolvo projetos práticos envolvendo extração, tratamento, transformação, modelagem e análise de dados, utilizando Python, SQL, bancos de dados e ferramentas de Business Intelligence.
 
-Possuo conhecimentos em desenvolvimento Back-end, APIs REST, automação de processos e integração com Inteligência Artificial, aplicando essas competências na construção de soluções orientadas a dados.
+Minha experiência com desenvolvimento Back-end, APIs REST, automação e Inteligência Artificial complementa minha formação na área de Dados, permitindo integrar diferentes tecnologias na construção de soluções.
 
-Meu objetivo é transformar dados em informações relevantes, desenvolver soluções eficientes e apoiar a tomada de decisões estratégicas.
+Tenho como objetivo transformar dados em informações relevantes, desenvolver soluções eficientes e contribuir para a tomada de decisões estratégicas.
 
 ---
 
@@ -46,12 +167,12 @@ Meu objetivo é transformar dados em informações relevantes, desenvolver solu�
 
 ### Backend & API Development
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,ts,fastapi,postman" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,ts,flask,fastapi,postman" />
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![API Integration](https://img.shields.io/badge/API_Integration-2563EB?style=for-the-badge)
 ![Authentication](https://img.shields.io/badge/Authentication-334155?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API_Integration-2563EB?style=for-the-badge)
 
 ### Artificial Intelligence & Automation
 
@@ -60,9 +181,9 @@ Meu objetivo é transformar dados em informações relevantes, desenvolver solu�
 ![AI Integration](https://img.shields.io/badge/AI_Integration-334155?style=for-the-badge)
 ![Automation](https://img.shields.io/badge/Automation-2563EB?style=for-the-badge)
 
-### Development Tools & Cloud
+### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,vercel" />
 
 ---
 
@@ -104,7 +225,7 @@ Meu objetivo é transformar dados em informações relevantes, desenvolver solu�
 - Data Processing Automation
 - Data Quality Fundamentals
 
-### Business Intelligence & Business Metrics
+### Business Intelligence
 
 - Key Performance Indicators (KPIs)
 - Revenue Analysis
@@ -114,76 +235,6 @@ Meu objetivo é transformar dados em informações relevantes, desenvolver solu�
 - Commercial Reports
 - Dashboards & Data Visualization
 - Data-Driven Decision Making
-
----
-
-## Projects & Repositories
-
-### Data Analytics & Engineering | Dados
-
-Repositório dedicado ao desenvolvimento de projetos de análise, tratamento, transformação e modelagem de dados, com foco em inteligência de negócios e tomada de decisões.
-
-**Principais projetos e atividades:**
-
-- Análise de vendas e faturamento.
-- Análise de crédito e indicadores financeiros.
-- Modelagem de bancos de dados relacionais.
-- Geração de dados sintéticos com Faker.
-- Processos ETL e integração de dados.
-- Consultas SQL, relacionamentos e agregações.
-- Dashboards e indicadores de desempenho.
-- Integração entre Python, PostgreSQL, Excel e Power BI.
-
-**Stack:** Python · Pandas · SQL · PostgreSQL · Faker · Excel · Power BI
-
-[![Repository](https://img.shields.io/badge/Access_Repository-Dados-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/dados)
-
----
-
-### Software Development | Dev
-
-Repositório voltado ao desenvolvimento de software, aplicações Back-end, APIs REST, automação de processos e integração com Inteligência Artificial.
-
-**Principais atividades:**
-
-- Desenvolvimento de APIs REST.
-- Integração com bancos de dados.
-- Autenticação e regras de negócio.
-- Testes e documentação de APIs.
-- Automação de processos.
-- Integração com ferramentas de Inteligência Artificial.
-
-**Stack:** Python · FastAPI · Node.js · PostgreSQL · SQLAlchemy · Postman
-
-[![Repository](https://img.shields.io/badge/Access_Repository-Dev-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/dev)
-
----
-
-### Studies & Practice | Studies
-
-Repositório dedicado à evolução técnica, estudos, exercícios práticos, experimentação de tecnologias e documentação do aprendizado.
-
-**Principais conteúdos:**
-
-- Lógica de programação.
-- Python e Pandas.
-- SQL e consultas avançadas.
-- Modelagem e arquitetura de bancos de dados.
-- Engenharia de Dados e ETL.
-- Excel e Power BI.
-- Desenvolvimento Back-end.
-- APIs REST e integração com IA.
-- Versionamento de código.
-
-[![Repository](https://img.shields.io/badge/Access_Repository-Studies-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/studies)
-
----
-
-### Professional Portfolio
-
-Portfólio profissional reunindo projetos, experiências, aplicações web, competências técnicas e soluções desenvolvidas na área de tecnologia.
-
-[![Repository](https://img.shields.io/badge/Access_Repository-Portfolio-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/portifolio)
 
 ---
 
@@ -224,7 +275,7 @@ Portfólio profissional reunindo projetos, experiências, aplicações web, comp
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/SEU-USUARIO">
+<a href="https://www.linkedin.com/in/rspitaletti">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
