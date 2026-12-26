@@ -1,5 +1,21 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a5f&height=220&section=header&text=Raul%20Spitaletti&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Engineering%20%7C%20Python%20%26%20SQL&descAlignY=55&descSize=17"/>
+<div align="center">
+
+# Raul Spitaletti
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Data+Analytics;Data+Engineering;Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL" alt="Data Analytics and Data Engineering"/>
+
+**Data Analytics | Data Engineering | Business Intelligence**
+
+Python · SQL · PostgreSQL · Pandas · Power BI
+
+![Data Analytics](https://img.shields.io/badge/Focus-Data_Analytics-1E3A5F?style=for-the-badge)
+![Data Engineering](https://img.shields.io/badge/Data-Engineering-334155?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend-API_Development-2563EB?style=for-the-badge)
+
+</div>
+
+---
 
 ## About Me
 
@@ -7,9 +23,11 @@ Estudante de Análise e Desenvolvimento de Sistemas, direcionando minha carreira
 
 Desenvolvo projetos práticos envolvendo extração, tratamento, transformação, modelagem e análise de dados, utilizando Python, SQL, bancos de dados relacionais e ferramentas de Business Intelligence.
 
-Possuo também conhecimentos em desenvolvimento Back-end, APIs REST, automação de processos e integração com Inteligência Artificial, aplicando essas competências na construção de soluções orientadas a dados.
+Possuo conhecimentos em desenvolvimento Back-end, APIs REST, automação de processos e integração com Inteligência Artificial, aplicando essas competências na construção de soluções orientadas a dados.
 
-Meu objetivo é transformar dados em informações relevantes para apoiar decisões estratégicas e solucionar problemas de negócio.
+Meu objetivo é transformar dados em informações relevantes, desenvolver soluções eficientes e apoiar a tomada de decisões estratégicas.
+
+---
 
 ## Technical Skills
 
@@ -33,7 +51,7 @@ Meu objetivo é transformar dados em informações relevantes para apoiar decis�
 ![CSV](https://img.shields.io/badge/CSV-217346?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
-### Databases
+### Databases & Data Modeling
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
 
@@ -48,6 +66,7 @@ Meu objetivo é transformar dados em informações relevantes para apoiar decis�
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![API Integration](https://img.shields.io/badge/API_Integration-2563EB?style=for-the-badge)
+![Authentication](https://img.shields.io/badge/Authentication-334155?style=for-the-badge)
 
 ### Artificial Intelligence & Automation
 
@@ -60,19 +79,22 @@ Meu objetivo é transformar dados em informações relevantes para apoiar decis�
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,aws,vercel" />
 
+---
+
 ## Data Skills & Concepts
 
-### Data Analysis
+### Data Analytics
 
 - Exploratory Data Analysis (EDA)
 - Data Cleaning & Transformation
 - Data Filtering & Aggregation
 - Data Validation
 - Missing Values & Duplicate Treatment
-- Business Intelligence
 - Data Visualization
-- KPIs & Business Metrics
+- Business Intelligence
+- KPIs & Performance Indicators
 - Financial & Commercial Analysis
+- Revenue & Sales Analysis
 
 ### SQL & Database Modeling
 
@@ -81,42 +103,76 @@ Meu objetivo é transformar dados em informações relevantes para apoiar decis�
 - Entity-Relationship Diagrams (ERD)
 - Primary & Foreign Keys
 - Database Normalization
+- Data Integrity & Relationships
 - SQL Queries & Joins
 - GROUP BY, HAVING & Aggregate Functions
-- Data Integrity & Relationships
+- Subqueries & Advanced SQL Fundamentals
 
 ### Data Engineering
 
 - Extract, Transform and Load (ETL)
 - Data Pipeline Fundamentals
-- Data Integration
+- Data Extraction & Integration
 - Synthetic Data Generation
 - CSV & JSON Processing
 - Python and PostgreSQL Integration
-- Process Automation
+- Data Processing Automation
+- Data Quality Fundamentals
+
+### Business Intelligence & Business Metrics
+
+- Key Performance Indicators (KPIs)
+- Revenue Analysis
+- Sales Performance
+- Financial Indicators
+- ROI & Payback
+- Commercial Reports
+- Dashboards & Data Visualization
+- Data-Driven Decision Making
+
+---
 
 ## Projects in Development
 
-### Sales Analytics
+### Sales Analytics | End-to-End Data Project
 
 Projeto de análise de dados comerciais, integrando Python, Pandas, PostgreSQL, Excel e Power BI.
 
-- Modelagem de bancos de dados relacionais.
-- Geração de dados sintéticos com Faker.
-- Tratamento e transformação de dados.
-- Relacionamento entre clientes, lojas, produtos e vendas.
-- Consultas SQL e análise de faturamento.
-- Desenvolvimento de indicadores comerciais.
+**Principais atividades:**
 
-### Credit Analysis
+- Modelagem conceitual, lógica e física do banco de dados.
+- Geração de dados sintéticos com Python e Faker.
+- Estruturação de clientes, lojas, produtos, vendas e itens de venda.
+- Tratamento, padronização e transformação de dados.
+- Consultas SQL, relacionamentos e agregações.
+- Análise de faturamento e desempenho comercial.
+- Desenvolvimento de indicadores e relatórios gerenciais.
+- Integração com ferramentas de Business Intelligence.
 
-Projeto voltado à análise de crédito e avaliação de regras de negócio.
+**Stack:** Python · Pandas · Faker · PostgreSQL · SQL · Excel · Power BI
 
-- Python e PostgreSQL.
+### Credit Analysis | Financial Data Project
+
+Projeto voltado à análise de crédito, modelagem de dados financeiros e aplicação de regras de negócio.
+
+**Principais atividades:**
+
 - Modelagem de clientes, empréstimos e faturas.
-- Aplicação de regras de aprovação de crédito.
-- Análise de indicadores financeiros.
-- Integração entre aplicação e banco de dados.
+- Desenvolvimento de regras de aprovação de crédito.
+- Integração entre Python e PostgreSQL.
+- Consultas SQL e relacionamentos entre tabelas.
+- Análise de indicadores financeiros e operacionais.
+- Estudo de inadimplência, ROI e Payback.
+
+**Stack:** Python · PostgreSQL · SQL · SQLAlchemy
+
+### Professional Portfolio
+
+Portfólio profissional com projetos e soluções desenvolvidas na área de tecnologia.
+
+[Access Repository](https://github.com/Raulspitalettig/portifolio)
+
+---
 
 ## Currently Studying
 
@@ -129,18 +185,31 @@ Projeto voltado à análise de crédito e avaliação de regras de negócio.
 - Database Architecture
 - Apache Spark Fundamentals
 
+---
+
 ## GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raulspitalettig&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raulspitalettig&layout=compact&theme=github_dark&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Raulspitalettig&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raulspitalettig&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+
 </div>
+
+### Contribution Activity
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raulspitalettig&theme=github-dark&hide_border=true"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raulspitalettig&theme=github-dark&hide_border=true" alt="Contribution Activity"/>
+
 </div>
 
+---
+
 ## Connect with Me
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/SEU-USUARIO">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -154,4 +223,8 @@ Projeto voltado à análise de crédito e avaliação de regras de negócio.
   <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a5f&height=100&section=footer"/>
+---
+
+**Transforming data into insights. Building solutions through technology.**
+
+</div>
