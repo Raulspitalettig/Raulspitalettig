@@ -1,10 +1,7 @@
 
 <div align="center">
-  <img src="./benner.svg" width="100%" alt="Raul Spitaletti"/>
+  <img src="./banner.svg" width="100%" alt="Raul Spitaletti"/>
 </div>
-
----
-
 ## About Me
 
 Estudante de Análise e Desenvolvimento de Sistemas, direcionando minha carreira para Análise de Dados, Engenharia de Dados e Business Intelligence.
