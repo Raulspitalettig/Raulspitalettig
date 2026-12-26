@@ -1,22 +1,6 @@
 
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Raul Spitaletti"/>
-</div>
-
----
-
-# Raul Spitaletti
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Data+Analytics;Data+Engineering;Business+Intelligence;Python+%7C+SQL+%7C+PostgreSQL" alt="Data Analytics and Data Engineering"/>
-
-**Data Analytics | Data Engineering | Business Intelligence**
-
-Python · SQL · PostgreSQL · Pandas · Power BI
-
-![Data Analytics](https://img.shields.io/badge/Focus-Data_Analytics-1E3A5F?style=for-the-badge)
-![Data Engineering](https://img.shields.io/badge/Data-Engineering-334155?style=for-the-badge)
-![Backend](https://img.shields.io/badge/Backend-API_Development-2563EB?style=for-the-badge)
-
+  <img src="./benner.svg" width="100%" alt="Raul Spitaletti"/>
 </div>
 
 ---
@@ -136,45 +120,73 @@ Meu objetivo é transformar dados em informações relevantes, desenvolver solu�
 
 ---
 
-## Projects in Development
+## Projects & Repositories
 
-### Sales Analytics | End-to-End Data Project
+### Data Analytics & Engineering | Dados
 
-Projeto de análise de dados comerciais, integrando Python, Pandas, PostgreSQL, Excel e Power BI.
+Repositório dedicado ao desenvolvimento de projetos de análise, tratamento, transformação e modelagem de dados, com foco em inteligência de negócios e tomada de decisões.
 
-**Principais atividades:**
+**Principais projetos e atividades:**
 
-- Modelagem conceitual, lógica e física do banco de dados.
-- Geração de dados sintéticos com Python e Faker.
-- Estruturação de clientes, lojas, produtos, vendas e itens de venda.
-- Tratamento, padronização e transformação de dados.
+- Análise de vendas e faturamento.
+- Análise de crédito e indicadores financeiros.
+- Modelagem de bancos de dados relacionais.
+- Geração de dados sintéticos com Faker.
+- Processos ETL e integração de dados.
 - Consultas SQL, relacionamentos e agregações.
-- Análise de faturamento e desempenho comercial.
-- Desenvolvimento de indicadores e relatórios gerenciais.
-- Integração com ferramentas de Business Intelligence.
+- Dashboards e indicadores de desempenho.
+- Integração entre Python, PostgreSQL, Excel e Power BI.
 
-**Stack:** Python · Pandas · Faker · PostgreSQL · SQL · Excel · Power BI
+**Stack:** Python · Pandas · SQL · PostgreSQL · Faker · Excel · Power BI
 
-### Credit Analysis | Financial Data Project
+[![Repository](https://img.shields.io/badge/Access_Repository-Dados-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/dados)
 
-Projeto voltado à análise de crédito, modelagem de dados financeiros e aplicação de regras de negócio.
+---
+
+### Software Development | Dev
+
+Repositório voltado ao desenvolvimento de software, aplicações Back-end, APIs REST, automação de processos e integração com Inteligência Artificial.
 
 **Principais atividades:**
 
-- Modelagem de clientes, empréstimos e faturas.
-- Desenvolvimento de regras de aprovação de crédito.
-- Integração entre Python e PostgreSQL.
-- Consultas SQL e relacionamentos entre tabelas.
-- Análise de indicadores financeiros e operacionais.
-- Estudo de inadimplência, ROI e Payback.
+- Desenvolvimento de APIs REST.
+- Integração com bancos de dados.
+- Autenticação e regras de negócio.
+- Testes e documentação de APIs.
+- Automação de processos.
+- Integração com ferramentas de Inteligência Artificial.
 
-**Stack:** Python · PostgreSQL · SQL · SQLAlchemy
+**Stack:** Python · FastAPI · Node.js · PostgreSQL · SQLAlchemy · Postman
+
+[![Repository](https://img.shields.io/badge/Access_Repository-Dev-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/dev)
+
+---
+
+### Studies & Practice | Studies
+
+Repositório dedicado à evolução técnica, estudos, exercícios práticos, experimentação de tecnologias e documentação do aprendizado.
+
+**Principais conteúdos:**
+
+- Lógica de programação.
+- Python e Pandas.
+- SQL e consultas avançadas.
+- Modelagem e arquitetura de bancos de dados.
+- Engenharia de Dados e ETL.
+- Excel e Power BI.
+- Desenvolvimento Back-end.
+- APIs REST e integração com IA.
+- Versionamento de código.
+
+[![Repository](https://img.shields.io/badge/Access_Repository-Studies-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/studies)
+
+---
 
 ### Professional Portfolio
 
-Portfólio profissional com projetos e soluções desenvolvidas na área de tecnologia.
+Portfólio profissional reunindo projetos, experiências, aplicações web, competências técnicas e soluções desenvolvidas na área de tecnologia.
 
-[Access Repository](https://github.com/Raulspitalettig/portifolio)
+[![Repository](https://img.shields.io/badge/Access_Repository-Portfolio-1E3A5F?style=for-the-badge&logo=github)](https://github.com/Raulspitalettig/portifolio)
 
 ---
 
@@ -205,7 +217,7 @@ Portfólio profissional com projetos e soluções desenvolvidas na área de tecn
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raulspitalettig&theme=github-dark&hide_border=true" alt="Contribution Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raulspitalettig&theme=github-dark&hide_border=true" alt="Contribution Activity"/>
 
 </div>
 
